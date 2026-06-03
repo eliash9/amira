@@ -1,0 +1,60 @@
+import { Product } from "@/context/CartContext";
+
+export const mockProducts: Product[] = [
+  {
+    id: "p1",
+    name: "Kopi Kenangan Mantan",
+    price: 19000,
+    imageUrl: "https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&w=400&q=80",
+    description: "Kopi susu dengan gula aren asli.",
+    category: "Coffee",
+  },
+  {
+    id: "p2",
+    name: "Americano",
+    price: 15000,
+    imageUrl: "https://images.unsplash.com/photo-1551030173-122aabc4489c?auto=format&fit=crop&w=400&q=80",
+    description: "Espresso dengan tambahan air murni.",
+    category: "Coffee",
+  },
+  {
+    id: "p3",
+    name: "Susu Sultan Boba",
+    price: 24000,
+    imageUrl: "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=400&q=80",
+    description: "Susu segar dengan boba premium manis.",
+    category: "Non-Coffee",
+  },
+  {
+    id: "p4",
+    name: "Matcha Espresso",
+    price: 22000,
+    imageUrl: "https://images.unsplash.com/photo-1536935338773-84642228f257?auto=format&fit=crop&w=400&q=80",
+    description: "Kombinasi unik matcha dan espresso.",
+    category: "Coffee",
+  },
+  {
+    id: "p5",
+    name: "Thai Tea",
+    price: 18000,
+    imageUrl: "https://images.unsplash.com/photo-1558160074-4d7d8bdf4256?auto=format&fit=crop&w=400&q=80",
+    description: "Teh Thailand autentik dengan susu kental manis.",
+    category: "Non-Coffee",
+  },
+  {
+    id: "p6",
+    name: "Croissant Butter",
+    price: 15000,
+    imageUrl: "https://images.unsplash.com/photo-1555507036-ab1e4006aaeb?auto=format&fit=crop&w=400&q=80",
+    description: "Croissant mentega klasik yang renyah.",
+    category: "Pastry",
+  },
+  {
+    id: "p7",
+    name: "Chocolate Muffin",
+    price: 18000,
+    imageUrl: "https://images.unsplash.com/photo-1607958996333-41aef7caefaa?auto=format&fit=crop&w=400&q=80",
+    description: "Muffin cokelat lezat dengan choco chips.",
+    category: "Pastry",
+  },
+];
