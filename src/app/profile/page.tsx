@@ -39,7 +39,7 @@ export default function ProfilePage() {
   return (
     <div className="flex flex-col min-h-full bg-warm pb-28">
       {/* Hero Profile */}
-      <div className="bg-gradient-to-b from-primary to-primary-dark px-4 pt-10 pb-20 text-white relative overflow-hidden">
+      <div className="bg-gradient-to-b from-primary to-primary-dark px-4 pt-10 pb-14 text-white relative">
         <div className="absolute -right-8 -top-8 w-40 h-40 bg-white/5 rounded-full" />
         <div className="absolute right-10 top-16 w-20 h-20 bg-white/5 rounded-full" />
         <p className="text-red-200 text-xs font-bold uppercase tracking-widest mb-4">Profilku</p>
@@ -59,7 +59,7 @@ export default function ProfilePage() {
       </div>
 
       {/* Points Card — Overlapping */}
-      <div className="px-4 -mt-10 mb-4">
+      <div className="px-4 -mt-8 mb-4 relative z-10">
         <div className="bg-white rounded-2xl p-4 shadow-lg border border-stone-100 flex items-center justify-between">
           <div>
             <p className="text-xs text-stone-400 font-semibold">Kenangan Points</p>
